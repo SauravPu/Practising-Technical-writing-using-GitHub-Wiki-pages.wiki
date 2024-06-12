@@ -16,3 +16,6 @@ Another table is given as well
 
 An image is added below
 
+![image](https://github.com/SauravPu/Practising-Technical-writing-using-GitHub-Wiki-pages/blob/main/page.PNG)
+
+[saurav4898@gmail.com](mailto:saurav4898@gmail.com)
