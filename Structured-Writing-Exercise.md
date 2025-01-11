@@ -1,7 +1,8 @@
 # Table of Contents
-1. [My Topic Title](#using-pycharm-community-edition)
+1. [Using PyCharm Community Edition](#using-pycharm-community-edition)
 # Using PyCharm Community Edition
-PyCharm Community Edition 2024 is a free and open-source integrated development environment (IDE) for programming in Python. It offers features like code editing, debugging, and testing tools, but lacks some advanced features found in the paid Professional Edition, such as support for web development and advanced database management. It is ideal for Python developers who need a lightweight and powerful tool for basic programming tasks.
+PyCharm Community Edition 2024 is a free and open-source integrated development environment (IDE) for programming in Python. It offers features like code editing, debugging, and testing tools, but lacks some advanced features found in the paid Professional Edition, such as support for web development and advanced database management. It is ideal for Python developers who need a lightweight and powerful tool for basic programming tasks. Given below is a general look into the first page that introduces us to the software product.
+
 # Applied Style Guide on using PyCharm
 ## Concept
 ### Summary
