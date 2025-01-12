@@ -1,7 +1,7 @@
 # Table of Contents
 1. [Using PyCharm Community Edition](#using-pycharm-community-edition)
 2. [Applied style Guide on using PyCharm](#applied-style-guide-on-using-pycharm)
-> [About the PyCharm App](#about-the-pycharm-app)
+3. [About the PyCharm App](#about-the-pycharm-app)
 
 # Using PyCharm Community Edition
 
@@ -49,6 +49,6 @@ Starting a new project in PyCharm requires some assistance from the options pres
 ### Prerequisites
 Good internet connection is required in combination with assured installation of latest PyCharm version for smoothly proceeding with the action
 ### Steps
-1.
+1. Click the 
 ### Result
 ### Example
