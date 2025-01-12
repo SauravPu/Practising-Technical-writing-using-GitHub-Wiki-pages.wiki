@@ -3,13 +3,16 @@
 # Using PyCharm Community Edition
 PyCharm Community Edition 2024 is a free and open-source integrated development environment (IDE) for programming in Python. It offers features like code editing, debugging, and testing tools, but lacks some advanced features found in the paid Professional Edition, such as support for web development and advanced database management. It is ideal for Python developers who need a lightweight and powerful tool for basic programming tasks. Given below is a general look into the first page that introduces us to the software product.
 ![First page of PyCharm Community Edition App](https://github.com/SauravPu/Practising-Technical-writing-using-GitHub-Wiki-pages/blob/main/photu.JPG)
+
 # Applied Style Guide on using PyCharm
+
 ## About the PyCharm app
 This guide provides information of the steps required to set up a great workplace inside PyCharm. This guides includes information such as:
 1. Opening text files
 2. Open python documents
 3. Opening existing projects
 4. Package installations
+
 ### Detailed Overview
 The PyCharm Community Edition application focuses on the delivery of code-based documents and other files in numerous formats. There are several functions which require instruments and packages for successful execution. Some of these packages include Pandas, Matplotlib and NumPy. Using these packages we can extract information from one file and use the same in another file. On a regular basis the virtual environment inside this application allows several functions such as:
 1. Code Editing: PyCharm Community Edition provides a smart code editor that includes features like syntax highlighting, code completion, and error detection to make coding easier and more efficient.
@@ -30,8 +33,10 @@ The PyCharm Community Edition application focuses on the delivery of code-based 
 
 9. Basic Code Assistance:
 PyCharm provides features such as auto-completion, suggestions, and in-line documentation to assist with coding more efficiently.
+
 ### Example
-Automated code assistance:
+Automated code assistance: Shown by the red squiggly lines which pop up in case of error occurrence as shown in the image below:
+![Automated code assistance in PyCharm](https://github.com/SauravPu/Practising-Technical-writing-using-GitHub-Wiki-pages/blob/main/photu3.JPG)
 
 ## Task 1
 ### Summary
