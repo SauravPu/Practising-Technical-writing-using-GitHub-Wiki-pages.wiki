@@ -36,6 +36,7 @@ PyCharm provides features such as auto-completion, suggestions, and in-line docu
 
 ### Example
 Automated code assistance: Shown by the red squiggly lines which pop up in case of error occurrence as shown in the image below:
+
 ![Automated code assistance in PyCharm](https://github.com/SauravPu/Practising-Technical-writing-using-GitHub-Wiki-pages/blob/main/photu3.JPG)
 
 ## Task 1
