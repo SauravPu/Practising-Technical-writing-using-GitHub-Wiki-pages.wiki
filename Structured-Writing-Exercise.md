@@ -60,27 +60,27 @@ _![Automated code assistance in PyCharm](https://github.com/SauravPu/Practising-
 
 ## Starting a new project in PyCharm
 ### Highlight
-Starting a new project in PyCharm requires some assistance from the options presented in Taskbar of the application. 
+_Starting a new project in PyCharm requires some assistance from the options presented in Taskbar of the application. _
 ### Prerequisites
-Good internet connection is required in combination with assured installation of latest PyCharm version for smoothly proceeding with the action
+_Good internet connection is required in combination with assured installation of latest PyCharm version for smoothly proceeding with the action_
 ### Steps
-1. Click the ![icon](https://github.com/SauravPu/Practising-Technical-writing-using-GitHub-Wiki-pages/blob/main/icon.JPG) and look for the "File" menu in the taskbar.
-2. Click the "New Project" option. In the pop-up window that open up successively, name the project at the very end of the address mentioned by default as per requirement without making any changes to the other areas of the address.
-3. Click on the "Create" button below.
+_1. Click the ![icon](https://github.com/SauravPu/Practising-Technical-writing-using-GitHub-Wiki-pages/blob/main/icon.JPG) and look for the "File" menu in the taskbar._
+_2. Click the "New Project" option. In the pop-up window that open up successively, name the project at the very end of the address mentioned by default as per requirement without making any changes to the other areas of the address._
+_3. Click on the "Create" button below._
 ### Result
-The resultant window opens up after some time as shown in the image below:
+_The resultant window opens up after some time as shown in the image below:_
 
 ![First page of PyCharm Community Edition App](https://github.com/SauravPu/Practising-Technical-writing-using-GitHub-Wiki-pages/blob/main/photu.JPG)
 ### Example
-1. After first step the screen appears as follows:
+1. _After first step the screen appears as follows:_
 
 ![first](https://github.com/SauravPu/Practising-Technical-writing-using-GitHub-Wiki-pages/blob/main/first.JPG)
 
-2. The second step yields results as follows:
+2. _The second step yields results as follows:_
  
 ![second](https://github.com/SauravPu/Practising-Technical-writing-using-GitHub-Wiki-pages/blob/main/second.JPG)
 
-3. The third step creates outcomes as follows:
+3. _The third step creates outcomes as follows:_
  
 ![third](https://github.com/SauravPu/Practising-Technical-writing-using-GitHub-Wiki-pages/blob/main/third.JPG)
 
