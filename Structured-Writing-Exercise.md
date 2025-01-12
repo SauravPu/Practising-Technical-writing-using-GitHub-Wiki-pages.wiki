@@ -2,6 +2,9 @@
 1. [Using PyCharm Community Edition](#using-pycharm-community-edition)
 2. [Applied style Guide on using PyCharm](#applied-style-guide-on-using-pycharm)
 3. [About the PyCharm App](#about-the-pycharm-app)
+> * [Summary](#summary)
+> * [Detailed overview](#detailed-overview)
+> * [Example](#example)
 
 # Using PyCharm Community Edition
 
