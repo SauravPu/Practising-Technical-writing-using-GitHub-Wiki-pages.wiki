@@ -12,6 +12,9 @@ PyCharm Community Edition 2024 is a free and open-source integrated development 
 # Applied Style Guide on using PyCharm
 
 ## About the PyCharm app
+
+### Summary
+
 This guide provides information of the steps required to set up a great workplace inside PyCharm. This guides includes information such as:
 1. Opening text files
 2. Open python documents
