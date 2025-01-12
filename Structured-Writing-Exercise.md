@@ -57,13 +57,13 @@ The resultant window opens up after some time as shown in the image below:
 
 ![First page of PyCharm Community Edition App](https://github.com/SauravPu/Practising-Technical-writing-using-GitHub-Wiki-pages/blob/main/photu.JPG)
 ### Example
-1. 
+1. After first step the screen appears as follows:
 ![first](https://github.com/SauravPu/Practising-Technical-writing-using-GitHub-Wiki-pages/blob/main/first.JPG)
 
-2.
+2. The second step yields results as follows:
  
 ![second](https://github.com/SauravPu/Practising-Technical-writing-using-GitHub-Wiki-pages/blob/main/second.JPG)
 
-3.
+3. The third step creates outcomes as follows:
  
 ![third](https://github.com/SauravPu/Practising-Technical-writing-using-GitHub-Wiki-pages/blob/main/third.JPG)
