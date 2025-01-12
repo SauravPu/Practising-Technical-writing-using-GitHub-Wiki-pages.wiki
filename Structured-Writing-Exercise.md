@@ -59,7 +59,11 @@ The resultant window opens up after some time as shown in the image below:
 ### Example
 1. 
 ![first](https://github.com/SauravPu/Practising-Technical-writing-using-GitHub-Wiki-pages/blob/main/first.JPG)
-2. 
+
+2.
+ 
 ![second](https://github.com/SauravPu/Practising-Technical-writing-using-GitHub-Wiki-pages/blob/main/second.JPG)
-3. 
+
+3.
+ 
 ![third](https://github.com/SauravPu/Practising-Technical-writing-using-GitHub-Wiki-pages/blob/main/third.JPG)
