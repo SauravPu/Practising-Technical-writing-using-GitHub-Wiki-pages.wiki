@@ -57,6 +57,9 @@ The resultant window opens up after some time as shown in the image below:
 
 ![First page of PyCharm Community Edition App](https://github.com/SauravPu/Practising-Technical-writing-using-GitHub-Wiki-pages/blob/main/photu.JPG)
 ### Example
-1. ![First page of PyCharm Community Edition App](https://github.com/SauravPu/Practising-Technical-writing-using-GitHub-Wiki-pages/blob/main/first.JPG)
-2. ![First page of PyCharm Community Edition App](https://github.com/SauravPu/Practising-Technical-writing-using-GitHub-Wiki-pages/blob/main/second.JPG)
-3. ![First page of PyCharm Community Edition App](https://github.com/SauravPu/Practising-Technical-writing-using-GitHub-Wiki-pages/blob/main/third.JPG)
+1. 
+![first](https://github.com/SauravPu/Practising-Technical-writing-using-GitHub-Wiki-pages/blob/main/first.JPG)
+2. 
+![second](https://github.com/SauravPu/Practising-Technical-writing-using-GitHub-Wiki-pages/blob/main/second.JPG)
+3. 
+![third](https://github.com/SauravPu/Practising-Technical-writing-using-GitHub-Wiki-pages/blob/main/third.JPG)
