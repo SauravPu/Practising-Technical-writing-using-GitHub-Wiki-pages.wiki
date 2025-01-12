@@ -18,7 +18,7 @@ The PyCharm Community Edition application focuses on the delivery of code-based 
 
 3. Version Control Integration: PyCharm supports integration with Git and other version control systems, allowing developers to manage code changes, collaborate with teams, and track version histories directly within the IDE.
 
-4. Debugging: It includes a powerful debugger to help identify and fix issues in Python code by allowing you to set breakpoints, step through code, and inspect variables.
+4. Debugging: It includes a powerful debugger to help identify and fix issues in Python code by allowing you to set breakpoints, step through code, and inspect variables. The picture below demonstrates the utilisation of debugging feature by the click of the bug-shaped button on the right-hand side of the taskbar.
 ![Debugging in PyCharm Community Edition App](https://github.com/SauravPu/Practising-Technical-writing-using-GitHub-Wiki-pages/blob/main/photu2.JPG)
 5. Testing: PyCharm Community Edition has basic support for running and managing unit tests in Python, allowing developers to ensure their code is functioning correctly.
 
@@ -31,6 +31,8 @@ The PyCharm Community Edition application focuses on the delivery of code-based 
 9. Basic Code Assistance:
 PyCharm provides features such as auto-completion, suggestions, and in-line documentation to assist with coding more efficiently.
 ### Example
+Automated code assistance:
+
 ## Task 1
 ### Summary
 ### Prerequisites
