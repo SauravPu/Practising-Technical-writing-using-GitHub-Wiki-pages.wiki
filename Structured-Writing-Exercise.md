@@ -10,7 +10,7 @@
 > * [Prerequisites](#prerequisites)
 > * [Steps](#steps)
 > * [Result](#result)
-> * [Example](#example)
+> * [Example](#example-1)
 
 # Using PyCharm Community Edition
 
