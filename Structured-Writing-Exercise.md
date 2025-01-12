@@ -1,6 +1,10 @@
 # Table of Contents
 1. [Using PyCharm Community Edition](#using-pycharm-community-edition)
+2. [Applied style Guide on using PyCharm](#applied-style-guide-on-using-pycharm)
+> [About the PyCharm App](#about-the-pycharm-app)
+
 # Using PyCharm Community Edition
+
 PyCharm Community Edition 2024 is a free and open-source integrated development environment (IDE) for programming in Python. It offers features like code editing, debugging, and testing tools, but lacks some advanced features found in the paid Professional Edition, such as support for web development and advanced database management. It is ideal for Python developers who need a lightweight and powerful tool for basic programming tasks. Given below is a general look into the first page that introduces us to the software product.
 ![First page of PyCharm Community Edition App](https://github.com/SauravPu/Practising-Technical-writing-using-GitHub-Wiki-pages/blob/main/photu.JPG)
 
@@ -39,9 +43,12 @@ Automated code assistance: Shown by the red squiggly lines which pop up in case 
 
 ![Automated code assistance in PyCharm](https://github.com/SauravPu/Practising-Technical-writing-using-GitHub-Wiki-pages/blob/main/photu3.JPG)
 
-## Task 1
+## Starting a new project in PyCharm
 ### Summary
+Starting a new project in PyCharm requires some assistance from the options presented in Taskbar of the application. 
 ### Prerequisites
+Good internet connection is required in combination with assured installation of latest PyCharm version for smoothly proceeding with the action
 ### Steps
+1.
 ### Result
 ### Example
