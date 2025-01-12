@@ -68,3 +68,4 @@ The resultant window opens up after some time as shown in the image below:
 3. The third step creates outcomes as follows:
  
 ![third](https://github.com/SauravPu/Practising-Technical-writing-using-GitHub-Wiki-pages/blob/main/third.JPG)
+
