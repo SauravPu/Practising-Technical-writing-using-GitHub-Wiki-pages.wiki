@@ -5,6 +5,12 @@
 > * [Summary](#summary)
 > * [Detailed overview](#detailed-overview)
 > * [Example](#example)
+4. [Starting a new project in PyCharm](#starting-a-new-project-in-pycharm)
+> * [Highlight](#highlight)
+> * [Prerequisites](#prerequisites)
+> * [Steps](#steps)
+> * [Result](#result)
+> * [Example](#example)
 
 # Using PyCharm Community Edition
 
@@ -53,7 +59,7 @@ _Automated code assistance: Shown by the red squiggly lines which pop up in case
 _![Automated code assistance in PyCharm](https://github.com/SauravPu/Practising-Technical-writing-using-GitHub-Wiki-pages/blob/main/photu3.JPG)_
 
 ## Starting a new project in PyCharm
-### Summary
+### Highlight
 Starting a new project in PyCharm requires some assistance from the options presented in Taskbar of the application. 
 ### Prerequisites
 Good internet connection is required in combination with assured installation of latest PyCharm version for smoothly proceeding with the action
