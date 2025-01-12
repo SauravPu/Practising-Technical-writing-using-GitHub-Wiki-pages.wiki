@@ -49,6 +49,10 @@ Starting a new project in PyCharm requires some assistance from the options pres
 ### Prerequisites
 Good internet connection is required in combination with assured installation of latest PyCharm version for smoothly proceeding with the action
 ### Steps
-1. Click the 
+1. Click the ![icon](https://github.com/SauravPu/Practising-Technical-writing-using-GitHub-Wiki-pages/blob/main/icon.JPG) and look for the "File" menu in the taskbar.
+2. Click the "New Project" option. In the pop-up window that open up successively, name the project at the very end of the address mentioned by default as per requirement without making any changes to the other areas of the address.
+3. Click on the "Create" button below.
 ### Result
+The resultant window opens up after some time as shown in the image below:
+
 ### Example
